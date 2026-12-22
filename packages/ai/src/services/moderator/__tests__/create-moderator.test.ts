@@ -314,7 +314,10 @@ describe('общий запрос', () => {
     const controller = new AbortController();
     const first = moderator.check('Ты тупой', { signal: controller.signal });
 
-    await Bun.sleep(3);
+    while (texts.length === 0) {
+      await Bun.sleep(1);
+    }
+
     controller.abort();
     await first.catch(() => undefined);
 
