@@ -1,0 +1,30 @@
+{
+  "name": "drennae-slova-source",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "rm -rf packages/*/dist && tsc -b",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "lint": "oxlint --type-aware .",
+    "lint:fix": "oxlint --type-aware --fix .",
+    "test": "bun test packages",
+    "test:watch": "bun test --watch packages",
+    "check": "bun install --frozen-lockfile && bun run build && bun run lint && bun run format:check && bun run test",
+    "release": "bun run check && bun scripts/release.ts",
+    "release:dry": "bun run release --dry-run"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.75.0",
+    "oxlint-tsgolint": "^7.0.2001",
+    "typescript": "~6.0.3",
+    "@types/bun": "^1.2.19"
+  },
+  "packageManager": "bun@1.2.19",
+  "license": "MIT"
+}

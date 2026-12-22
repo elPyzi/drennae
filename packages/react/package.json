@@ -1,0 +1,72 @@
+{
+  "name": "@drennae-slova/react",
+  "version": "0.1.0",
+  "description": "Profanity check for React: inputs, hook and censored text",
+  "keywords": [
+    "profanity",
+    "profanity-filter",
+    "bad-words",
+    "moderation",
+    "russian",
+    "belarusian",
+    "english",
+    "react",
+    "react-hook-form",
+    "input",
+    "hook"
+  ],
+  "homepage": "https://github.com/elPyzi/drennae/tree/main/packages/react#readme",
+  "bugs": {
+    "url": "https://github.com/elPyzi/drennae/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "danilapyzhikov"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elPyzi/drennae.git",
+    "directory": "packages/react"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "!dist/.tsbuildinfo",
+    "src",
+    "!src/**/__tests__"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@drennae-slova/core": "workspace:^"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@testing-library/dom": "^10.4.0",
+    "@happy-dom/global-registrator": "^21.0.4",
+    "react-hook-form": "^7.92.0",
+    "@mantine/core": "^9.8.2",
+    "@mantine/hooks": "^9.8.2",
+    "axe-core": "^4.14.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

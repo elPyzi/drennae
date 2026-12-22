@@ -1,0 +1,76 @@
+{
+  "name": "@drennae-slova/nestjs",
+  "version": "0.1.0",
+  "description": "Profanity filter for NestJS: module, service and IsNotProfane decorator",
+  "keywords": [
+    "profanity",
+    "profanity-filter",
+    "bad-words",
+    "moderation",
+    "russian",
+    "belarusian",
+    "english",
+    "nestjs",
+    "class-validator",
+    "decorator"
+  ],
+  "homepage": "https://github.com/elPyzi/drennae/tree/main/packages/nestjs#readme",
+  "bugs": {
+    "url": "https://github.com/elPyzi/drennae/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "danilapyzhikov"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elPyzi/drennae.git",
+    "directory": "packages/nestjs"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "!dist/.tsbuildinfo",
+    "src",
+    "!src/**/__tests__"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@drennae-slova/class-validator": "workspace:^",
+    "@drennae-slova/core": "workspace:^"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "peerDependencies": {
+    "@drennae-slova/ai": "workspace:^",
+    "@nestjs/common": ">=10.0.0",
+    "class-validator": ">=0.14.0"
+  },
+  "devDependencies": {
+    "@drennae-slova/ai": "workspace:^",
+    "@nestjs/common": "^12.0.1",
+    "@nestjs/core": "^12.0.1",
+    "@nestjs/testing": "^12.0.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1",
+    "ai": "^7.1.17",
+    "class-validator": "^0.15.1",
+    "zod": "^4.6.7"
+  },
+  "peerDependenciesMeta": {
+    "@drennae-slova/ai": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

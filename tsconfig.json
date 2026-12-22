@@ -1,0 +1,23 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/core"
+    },
+    {
+      "path": "./packages/class-validator"
+    },
+    {
+      "path": "./packages/validators"
+    },
+    {
+      "path": "./packages/react"
+    },
+    {
+      "path": "./packages/ai"
+    },
+    {
+      "path": "./packages/nestjs"
+    }
+  ]
+}

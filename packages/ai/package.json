@@ -1,0 +1,70 @@
+{
+  "name": "@drennae-slova/ai",
+  "version": "0.1.0",
+  "description": "Text moderation through a language model: insults, threats and hate",
+  "keywords": [
+    "profanity",
+    "profanity-filter",
+    "bad-words",
+    "moderation",
+    "russian",
+    "belarusian",
+    "english",
+    "ai",
+    "ai-sdk",
+    "llm",
+    "toxicity"
+  ],
+  "homepage": "https://github.com/elPyzi/drennae/tree/main/packages/ai#readme",
+  "bugs": {
+    "url": "https://github.com/elPyzi/drennae/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "danilapyzhikov"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elPyzi/drennae.git",
+    "directory": "packages/ai"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "!dist/.tsbuildinfo",
+    "src",
+    "!src/**/__tests__"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@drennae-slova/core": "workspace:^"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "ai": ">=7.0.0",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "devDependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "ai": "^7.1.17",
+    "zod": "^4.6.7"
+  },
+  "peerDependenciesMeta": {
+    "@huggingface/transformers": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
